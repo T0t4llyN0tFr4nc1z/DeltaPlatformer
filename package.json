@@ -1,0 +1,9 @@
+{
+  "name": "deltaplatformer",
+  "version": "1.0.0",
+  "description": "A little platformer fighting game on Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  }
+}

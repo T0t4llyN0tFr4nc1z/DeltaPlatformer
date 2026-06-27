@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.game-container {
+  position: relative;
+  display: inline-block;
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+canvas {
+  display: block;
+  background-color: #333;
+}
